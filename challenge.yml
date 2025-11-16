@@ -1,0 +1,9 @@
+version: "3.9"
+services:
+  web-challenge:
+    build: .
+    container_name: blacklist-challenge
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
